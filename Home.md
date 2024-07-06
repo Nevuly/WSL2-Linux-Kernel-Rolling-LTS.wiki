@@ -5,6 +5,8 @@
 | Linux 6.6.x    | LTS Support |
 | Linux 6.1.x    | End Of Life |
 
+# [Issue Report](https://github.com/Nevuly/WSL2-Rolling-Kernel-Issue/issues)
+
 # Kernel Modules and Kernel Headers installation guide
 
 **NOTICE**
