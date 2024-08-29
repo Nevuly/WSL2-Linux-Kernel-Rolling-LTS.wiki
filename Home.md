@@ -1,9 +1,9 @@
 # Kernel Status
 
-| Kernel Version | Status |
-|:--------------:|:------:|
-| Linux 6.6.x    | LTS Support |
-| Linux 6.1.x    | End Of Life |
+| Channel | Kernel Version |
+|:-------:|:--------------:|
+| Stable  | [Linux 6.10](https://github.com/Nevuly/WSL2-Linux-Kernel-Rolling) |
+| LTS     | Linux 6.6      |
 
 # [Issue Report](https://github.com/Nevuly/WSL2-Rolling-Kernel-Issue/issues)
 
