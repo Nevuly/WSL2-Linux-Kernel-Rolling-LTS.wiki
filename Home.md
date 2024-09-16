@@ -2,7 +2,7 @@
 
 | Channel | Kernel Version |
 |:-------:|:--------------:|
-| Stable  | [Linux 6.10](https://github.com/Nevuly/WSL2-Linux-Kernel-Rolling) |
+| Stable  | [Linux 6.11](https://github.com/Nevuly/WSL2-Linux-Kernel-Rolling) |
 | LTS     | Linux 6.6      |
 
 # [Issue Report](https://github.com/Nevuly/WSL2-Rolling-Kernel-Issue/issues)
